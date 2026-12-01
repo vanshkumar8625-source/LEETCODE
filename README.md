@@ -58,6 +58,7 @@
 | [0728-self-dividing-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0877-stone-game) |
 | [1154-day-of-the-year](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1154-day-of-the-year) |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
@@ -217,6 +218,7 @@
 | [0704-binary-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0875-koko-eating-bananas) |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
@@ -280,6 +282,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Hash Table
 |  |
@@ -518,4 +521,24 @@
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0456-132-pattern) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
