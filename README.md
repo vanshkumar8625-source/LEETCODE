@@ -131,6 +131,7 @@
 | [0213-house-robber-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0219-contains-duplicate-ii) |
+| [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0268-missing-number](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0274-h-index) |
 | [0287-find-the-duplicate-number](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0287-find-the-duplicate-number) |
@@ -323,6 +324,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0213-house-robber-ii) |
+| [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0410-split-array-largest-sum](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0877-stone-game](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0877-stone-game) |
 ## Game Theory
@@ -389,6 +391,7 @@
 | [0048-rotate-image](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0867-transpose-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0867-transpose-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1380-lucky-numbers-in-a-matrix) |
