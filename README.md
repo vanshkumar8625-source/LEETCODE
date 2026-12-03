@@ -197,6 +197,7 @@
 | [0189-rotate-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0287-find-the-duplicate-number) |
+| [0295-find-median-from-data-stream](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0876-middle-of-the-linked-list](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -238,6 +239,7 @@
 | [0242-valid-anagram](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0274-h-index) |
+| [0295-find-median-from-data-stream](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -259,6 +261,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0621-task-scheduler](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0621-task-scheduler) |
@@ -504,11 +507,13 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0146-lru-cache) |
+| [0295-find-median-from-data-stream](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0901-online-stock-span](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0295-find-median-from-data-stream) |
 | [0901-online-stock-span](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0901-online-stock-span) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 ## Quickselect
