@@ -128,6 +128,7 @@
 | [0169-majority-element](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
@@ -390,12 +391,14 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 ## Matrix
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0867-transpose-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0867-transpose-matrix) |
@@ -555,4 +558,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
