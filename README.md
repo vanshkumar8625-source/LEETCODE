@@ -16,6 +16,7 @@
 | [0214-shortest-palindrome](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0290-word-pattern) |
+| [0402-remove-k-digits](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0796-rotate-string) |
@@ -345,6 +346,7 @@
 | [0020-valid-parentheses](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0739-daily-temperatures) |
@@ -356,6 +358,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0402-remove-k-digits](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0739-daily-temperatures) |
@@ -410,6 +413,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0621-task-scheduler](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0680-valid-palindrome-ii) |
