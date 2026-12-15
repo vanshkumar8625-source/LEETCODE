@@ -152,6 +152,7 @@
 | [0456-132-pattern](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0496-next-greater-element-i) |
+| [0542-01-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
@@ -347,6 +348,7 @@
 | [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0410-split-array-largest-sum](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0542-01-matrix) |
 | [0877-stone-game](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Game Theory
@@ -419,6 +421,7 @@
 | [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0542-01-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0542-01-matrix) |
 | [0867-transpose-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0867-transpose-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1672-richest-customer-wealth](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1672-richest-customer-wealth) |
@@ -589,6 +592,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0542-01-matrix) |
 ## Queue
 |  |
 | ------- |
