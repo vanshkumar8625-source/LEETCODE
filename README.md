@@ -10,6 +10,7 @@
 | [0012-integer-to-roman](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0020-valid-parentheses) |
+| [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0205-isomorphic-strings) |
@@ -120,6 +121,7 @@
 | [0054-spiral-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -422,6 +424,7 @@
 | [0048-rotate-image](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0221-maximal-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -591,6 +594,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
@@ -611,4 +615,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0239-sliding-window-maximum) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
