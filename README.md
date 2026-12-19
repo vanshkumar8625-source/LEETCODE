@@ -49,6 +49,7 @@
 | [0012-integer-to-roman](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0204-count-primes) |
@@ -226,6 +227,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -619,4 +621,8 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0079-word-search) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
