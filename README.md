@@ -201,6 +201,7 @@
 | [3731-find-missing-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
@@ -292,6 +293,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -357,6 +359,7 @@
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -474,6 +477,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Primality Test
 |  |
 | ------- |
