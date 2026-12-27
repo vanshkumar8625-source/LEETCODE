@@ -38,6 +38,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -88,6 +89,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -478,6 +480,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Primality Test
 |  |
 | ------- |
