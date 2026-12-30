@@ -192,6 +192,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1672-richest-customer-wealth) |
+| [1748-sum-of-unique-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -321,6 +322,7 @@
 | [0912-sort-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0912-sort-an-array) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3467-transform-array-by-parity](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3467-transform-array-by-parity) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -362,6 +364,7 @@
 | [0771-jewels-and-stones](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/0771-jewels-and-stones) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1512-number-of-good-pairs) |
+| [1748-sum-of-unique-elements](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vanshkumar8625-source/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
